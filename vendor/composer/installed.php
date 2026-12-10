@@ -3,7 +3,7 @@
         'name' => 'hasinduvajiranga/laravel-engineering-log',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '6516027b19ada12a192fe3644ac5f0888370b32a',
+        'reference' => '56eed54144580abe32fe19ed5fe4c4435caf2f35',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -49,7 +49,7 @@
         'hasinduvajiranga/laravel-engineering-log' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '6516027b19ada12a192fe3644ac5f0888370b32a',
+            'reference' => '56eed54144580abe32fe19ed5fe4c4435caf2f35',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
