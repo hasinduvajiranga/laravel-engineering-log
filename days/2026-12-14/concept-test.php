@@ -1,13 +1,13 @@
 <?php
 
-use Tests\TestCase;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
 
 class SyncPostTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function testSyncQueueFallback()
+    public function test_sync_queue_fallback()
     {
         // Create a new user
         $user = User::create(['name' => 'John Doe']);
